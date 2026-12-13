@@ -1,5 +1,4 @@
 import { defineConfig, type Plugin } from 'vite'
-import react from '@vitejs/plugin-react'
 
 // Vercel applies vercel.json in production. Mirror these two static routes in
 // Vite so its SPA fallback does not serve the portfolio in local previews.
@@ -31,5 +30,5 @@ function relayStaticPages(): Plugin {
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), relayStaticPages()],
+  plugins: [relayStaticPages()],
 })

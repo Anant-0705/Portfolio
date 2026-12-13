@@ -1,13 +1,94 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/luffy3.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anant Singhal</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#e9e9e9">
+<title>Anant Singhal — Full Stack Engineer</title>
+<meta name="description" content="Selected projects and experience of Anant Singhal, a full stack engineer in Ghaziabad, India, specializing in backend systems and DevOps.">
+<link rel="icon" href="/mark.svg">
+<link rel="preload" href="/lake.png" as="image">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/three.min.js"></script>
+<script defer src="/sculptures.js"></script>
+<script defer src="/scene.js"></script>
+<script defer src="/main.js"></script>
+</head>
+<body>
+<div class="world" aria-hidden="true">
+  <div class="night"></div><div class="lake"></div>
+  <canvas id="scene"></canvas>
+  <div class="shade"></div><div class="grain"></div>
+</div>
+<header>
+  <a href="#home" data-go="0" aria-label="Anant Singhal, home" class="logo"><svg viewBox="0 0 80 42" width="77" height="41" aria-hidden="true"><path fill="currentColor" d="M0 39 21 3h11l7 36H28l-1.1-7H16l5-9h4.3L24 15 11 39zm39-10h19l2-4H48c-6 0-9-4-6-10l3-6c2-4 5-6 10-6h22l-5 10H54l-2 4h12c7 0 9 5 6 10l-3 6q-3 6-10 6H41z"/><path fill="#ff4b20" d="M70 30h9v9h-9z"/></svg></a>
+  <nav id="links" aria-label="Portfolio">
+    <a data-go="1" href="#work">Work</a>
+    <a data-go="3" href="#experience">Experience</a>
+    <a data-go="4" href="#achievements">Achievements</a>
+    <a data-go="5" href="#certifications">Certifications</a>
+    <a data-go="6" href="#about">About</a>
+    <a href="Anant-Singhal.pdf" target="_blank" rel="noopener">Résumé</a>
+  </nav>
+  <div class="end"><a class="contact" href="#contact" data-go="7">Get in touch</a>
+  <button class="menu" aria-expanded="false" aria-controls="links" aria-label="Toggle menu"><i></i><i></i></button></div>
+</header>
+<main>
+<section class="chapter hero live" id="home" aria-label="Introduction">
+<h1><span>Anant</span> <span>Singhal</span></h1>
+<div class="roles mono"><span>Full Stack Engineer</span><span>Backend &amp; DevOps</span></div>
+</section>
+<section id="work" class="chapter page" inert>
+<div class="kicker mono">Selected work &nbsp; / &nbsp; February 2026</div>
+<h2>DustBill</h2>
+<p>I built an invoicing app for freelancers who work across currencies. It keeps each client’s contracts, invoices and payment history together.</p>
+<div class="stack">React &nbsp; / &nbsp; Supabase &nbsp; / &nbsp; PostgreSQL</div>
+<button class="more" data-read="bill">Explore project <b></b></button><button class="other" data-read="more">More projects</button>
+</section>
+<section id="karya" class="chapter page right" inert>
+<div class="kicker mono">Selected work &nbsp; / &nbsp; December 2025</div>
+<h2>Karya</h2>
+<p>A task planner that brings reminders and to-do lists into one place. I built the full stack, from sign-in to automated deployments.</p>
+<div class="stack">Next.js &nbsp; / &nbsp; TypeScript &nbsp; / &nbsp; Prisma &nbsp; / &nbsp; Neon</div>
+<button class="more" data-read="karya">Explore project <b></b></button><button class="other" data-read="more">More projects</button>
+</section>
+<section id="experience" class="chapter page" inert>
+<div class="kicker mono">Internships &nbsp; / &nbsp; 2026</div>
+<h2 class="smaller">Experience</h2>
+<button class="job" data-read="labs"><span>LAFLABS<small>Full Stack Engineer Intern</small></span><time class="current">May – Present</time><b></b></button>
+<button class="job" data-read="skylent"><span>Skylent Global<small>Backend &amp; DevOps Intern</small></span><time>Jul – Aug</time><b></b></button>
+</section>
+<section id="achievements" class="chapter page right feature" inert>
+<div class="kicker mono">Hackathons &amp; leadership</div>
+<h2>Achievements</h2>
+<button class="job" data-read="sphinx"><span>Sphinx 2026<small>1st runner-up · MNIT Jaipur</small></span><time class="current">₹45,000</time><b></b></button>
+<button class="job" data-read="intel"><span>Intel Bengaluru<small>KIET representative · AI Next Gen Bootcamp</small></span><b></b></button>
+<button class="job" data-read="lead"><span>Hackathons &amp; community<small>Three wins and 1,000+ event participants</small></span><b></b></button>
+</section>
+<section id="certifications" class="chapter page feature" inert>
+<div class="kicker mono">Amazon Web Services</div>
+<h2>Certifications</h2>
+<button class="job" data-read="architect"><span>AWS Certified Solutions Architect<small class="level">Associate · SAA-C03</small><small>Issued May 2026 · Expires May 2029</small></span><b></b></button>
+<button class="job" data-read="cloud"><span>AWS Certified Cloud Practitioner<small class="level">Foundational · CLF-C02</small><small>Issued Dec 2025 · Expires Dec 2028</small></span><b></b></button>
+</section>
+<section id="about" class="chapter page right" inert>
+<div class="kicker mono">About me &nbsp; / &nbsp; Ghaziabad, India</div>
+<h2>Hi, I’m Anant.</h2>
+<p>I study computer science and AI at KIET and work as a full stack engineering intern at LAFLABS. I like building the systems behind an app, from the first database query to the deployment pipeline.</p>
+<button class="more" data-read="bio">Skills &amp; education <b></b></button>
+</section>
+<section id="contact" class="chapter page" inert>
+<div class="kicker mono">Contact</div>
+<h2>Let’s talk.</h2>
+<div class="email"><a href="mailto:anantsinghal2134@gmail.com">anantsinghal2134@gmail.com</a><button aria-label="Copy email address" id="copy"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></svg></button></div>
+<div class="social"><a href="https://github.com/Anant-0705" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/anant-singhal01/" target="_blank" rel="noopener">LinkedIn</a><a href="Anant-Singhal.pdf" target="_blank" rel="noopener">Résumé</a></div>
+<div id="feedback" role="status"></div>
+</section>
+</main>
+<footer>
+<button id="sound" class="mono" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Sound off</button>
+<button id="next" class="mono"><span class="mouse"></span><span>Scroll to explore</span></button>
+<div class="index mono"><span id="counter">01</span><div class="track"><i></i></div>08</div>
+</footer>
+<dialog aria-labelledby="detailTitle"><div class="panel"><button class="close" aria-label="Close details"></button><div id="detail"></div></div></dialog>
+</body></html>
